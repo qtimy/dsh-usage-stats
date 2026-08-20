@@ -1,5 +1,7 @@
 # dsh-usage-stats
 
+English | [简体中文](README.zh-CN.md)
+
 A DeepSeek Harness plugin that reads local session logs and displays per-model
 token usage for today, 7 days, 30 days, or all time. It reports input, output,
 and cache-read tokens and renders its charts as SVG in the DSH web interface.
