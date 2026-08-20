@@ -1,0 +1,6 @@
+# dsh-usage-stats — bundle patch layer
+# Inserts the dual-face plugin row: host half serves /usage-stats routes,
+# client half (dsh.client in package.json) renders the sidebar entry + charts.
+- insert:
+    - id: usage-stats
+      name: dsh-usage-stats

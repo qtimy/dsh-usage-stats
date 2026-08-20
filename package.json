@@ -1,0 +1,52 @@
+{
+  "name": "dsh-usage-stats",
+  "version": "0.1.0",
+  "description": "Per-model token usage statistics for DeepSeek Harness — exact input/output/cache-read token totals aggregated from session logs, with day/7d/30d/all ranges and pure-SVG overview & per-model charts in the web GUI.",
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "cordis",
+    "usage",
+    "token-stats"
+  ],
+  "license": "MIT",
+  "type": "module",
+  "main": "./lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "package.json",
+    "cordis.patch.yml",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/qtimy/dsh-usage-stats.git"
+  },
+  "homepage": "https://github.com/qtimy/dsh-usage-stats#readme",
+  "bugs": {
+    "url": "https://github.com/qtimy/dsh-usage-stats/issues"
+  },
+  "dependencies": {},
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "inject": [
+        "@deepseek-ai/dsh-client-runtime"
+      ],
+      "platform": "web"
+    }
+  }
+}
