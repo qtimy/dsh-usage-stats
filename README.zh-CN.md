@@ -15,7 +15,7 @@
 
 ## 兼容性
 
-已在 DSH `0.1.0-rc.8` 和 Node.js 22 上测试。
+已在 DSH `0.1.1-rc.1` 和 Node.js 22 上测试。
 
 本项目与另外两个独立项目
 [`Make0209/dsh-usage-stats`](https://github.com/Make0209/dsh-usage-stats) 和

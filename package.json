@@ -1,6 +1,6 @@
 {
   "name": "dsh-usage-stats",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Per-model token usage statistics for DeepSeek Harness — exact input/output/cache-read token totals aggregated from session logs, with day/7d/30d/all ranges and pure-SVG overview & per-model charts in the web GUI.",
   "keywords": [
     "dsh-plugin",
@@ -21,7 +21,8 @@
     "lib",
     "package.json",
     "cordis.patch.yml",
-    "README.md"
+    "README.md",
+    "README.zh-CN.md"
   ],
   "engines": {
     "node": ">=22.0.0"

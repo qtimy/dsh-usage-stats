@@ -15,7 +15,7 @@ the DSH web interface.
 
 ## Compatibility
 
-Tested with DSH `0.1.0-rc.8` and Node.js 22.
+Tested with DSH `0.1.1-rc.1` and Node.js 22.
 
 This project is not affiliated with the separate
 [`Make0209/dsh-usage-stats`](https://github.com/Make0209/dsh-usage-stats) or
